@@ -1,4 +1,5 @@
 # Laboratorio 01 - Criptografia
+
 # Felipe Bustos López
 
 Este repositorio contiene el desarrollo de las tres actividades del Laboratorio 1. Las pruebas de tráfico ICMP fueron realizadas de forma local utilizando la dirección `127.0.0.1`.
@@ -54,7 +55,7 @@ larycxpajorj h bnpdarmjm nw anmnb
 
 El archivo `pingv4.py` toma el mensaje cifrado y transmite un carácter por cada paquete ICMP Echo Request.
 
-Para las pruebas se utilizó `127.0.0.1` como destino. Los paquetes fueron construidos intentando mantener características observadas previamente en un ping normal de macOS:
+Para las pruebas se utilizó `127.0.0.1` como destino. Los paquetes fueron construidos manteniendo características observadas previamente en un ping normal de macOS:
 
 - ICMP Type 8
 - Code 0
@@ -93,9 +94,15 @@ Ejecución de `pingv4.py`:
 
 ![Ejecución de pingv4](Actividad02_img/Actividad02_Terminal.png)
 
-Tráfico generado observado en Wireshark:
+Primer carácter del mensaje observado en Wireshark:
 
-![Tráfico ICMP generado](Actividad02_img/Actividad02_Wireshark.png)
+![Primer carácter ICMP](Actividad02_img/Actividad02_Wireshark.png)
+
+Último carácter del mensaje observado en Wireshark:
+
+![Último carácter ICMP](Actividad02_img/Actividad02_Wireshark_final.png)
+
+En esta última captura se observa el paquete con número de secuencia 32. El primer byte utilizado para transportar información posee el valor hexadecimal `0x62`, correspondiente al carácter ASCII `b`, que representa el último carácter del mensaje transmitido.
 
 Ping normal posterior:
 
@@ -167,5 +174,3 @@ LAB01_ICMP.pcapng
       v
 Texto recuperado
 ```
-# Lab01-Criptografia
-# Lab01-Criptografia
